@@ -4,10 +4,10 @@ The smallest Flask app worth deploying: no APIs and no keys, so it works on a fr
 
 ## How to run it on your laptop
 1. `git clone https://github.com/paulate/hcde310-deploy-demo.git`, then `cd hcde310-deploy-demo`
-1. `python3 -m venv .venv`
-2. `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`)
-3. `pip install -r requirements.txt`
-4. `flask --app app run --debug`, then open http://127.0.0.1:5000
+2. `python3 -m venv .venv`
+3. `source .venv/bin/activate` (Windows: `.venv\Scripts\activate`)
+4. `pip install -r requirements.txt`
+5. `flask --app app run --debug`, then open http://127.0.0.1:5000
 
 ## Deploy it on PythonAnywhere
 1. Make a free (Beginner) account at pythonanywhere.com. Your app will live at `yourname.pythonanywhere.com`.
